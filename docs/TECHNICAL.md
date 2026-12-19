@@ -115,7 +115,10 @@ full (10000, at player offset `0x32c`), a Y press as the ball came in played
 Mario's full Power Shot: close-up, charge and smash, after which the gauge
 dropped to about half. The first match opens with
 the Shot Lesson; its "Start the match" prompt is Start on both controllers (the
-game turns the Wii Remote's 1 button into GameCube Start). Not yet tested on a
+game turns the Wii Remote's 1 button into GameCube Start). A full 2-game, 1-set
+exhibition match against a Novice computer player was also played from the first
+serve to "Game, Set & Match" on all three releases with only a GameCube pad
+(patched with both patches; re-run 2026-12-19). Not yet tested on a
 console.
 
 ## Sites by release
